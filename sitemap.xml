@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://webzone-eg.com/</loc>
+<xhtml:link rel="alternate" hreflang="ar" href="https://webzone-eg.com/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://webzone-eg.com/en/" />
+<priority>1</priority>
+</url>
+<url>
+<loc>https://webzone-eg.com/en/</loc>
+<xhtml:link rel="alternate" hreflang="ar" href="https://webzone-eg.com/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://webzone-eg.com/en/" />
+<priority>1</priority>
+</url>
+<url>
+<loc>https://webzone-eg.com/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="ar" href="https://webzone-eg.com/privacy/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://webzone-eg.com/en/privacy/" />
+<priority>0.3</priority>
+</url>
+<url>
+<loc>https://webzone-eg.com/en/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="ar" href="https://webzone-eg.com/privacy/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://webzone-eg.com/en/privacy/" />
+<priority>0.3</priority>
+</url>
+<url>
+<loc>https://webzone-eg.com/terms/</loc>
+<xhtml:link rel="alternate" hreflang="ar" href="https://webzone-eg.com/terms/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://webzone-eg.com/en/terms/" />
+<priority>0.3</priority>
+</url>
+<url>
+<loc>https://webzone-eg.com/en/terms/</loc>
+<xhtml:link rel="alternate" hreflang="ar" href="https://webzone-eg.com/terms/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://webzone-eg.com/en/terms/" />
+<priority>0.3</priority>
+</url>
+</urlset>

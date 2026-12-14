@@ -1,0 +1,54 @@
+# صور المواقع التجريبية
+
+كلها من Unsplash برخصة https://unsplash.com/license (استخدام تجاري مجاني).
+
+- fashion-blue: https://images.unsplash.com/photo-1539109136881-3be0616acf4b
+- fashion-burgundy: https://images.unsplash.com/photo-1483985988355-763728e1935b
+- fashion-navy: https://images.unsplash.com/photo-1507680434567-5739c80be1ac
+- fashion-bomber: https://images.unsplash.com/photo-1591047139829-d91aecb6caea
+- fashion-tee: https://images.unsplash.com/photo-1521572163474-6864f9cf17ab
+- fashion-sweat: https://images.unsplash.com/photo-1620799140408-edc6dcb6d633
+- fashion-knit: https://images.unsplash.com/photo-1434389677669-e08b4cac3105
+- fashion-rack: https://images.unsplash.com/photo-1490481651871-ab68de25d43d
+- food-tagine: https://images.unsplash.com/photo-1541518763669-27fef04b14ea
+- food-salad: https://images.unsplash.com/photo-1512621776951-a57141f2eefd
+- food-soup: https://images.unsplash.com/photo-1547592166-23ac45744acd
+- food-dawood: https://images.unsplash.com/photo-1529042410759-befb1204b468
+- food-grill: https://images.unsplash.com/photo-1555939594-58d7cb561ad1
+- food-lemon: https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd
+- food-dessert: https://images.unsplash.com/photo-1551024506-0bccd828d307
+- food-crepe: https://images.unsplash.com/photo-1519676867240-f03562e64548
+- clinic-room: https://images.unsplash.com/photo-1629909613654-28e377c37b09
+- clinic-dental: https://images.unsplash.com/photo-1606811841689-23dfddce3e95
+- clinic-skin: https://images.unsplash.com/photo-1570172619644-dfd03ed5d881
+- clinic-kids: https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9
+- clinic-doctor1: https://images.unsplash.com/photo-1612349317150-e413f6a5b16d
+- clinic-doctor2: https://images.unsplash.com/photo-1559839734-2b71ea197ec2
+- clinic-doctor3: https://images.unsplash.com/photo-1622253692010-333f2da6031d
+- home-dusk: https://images.unsplash.com/photo-1600585154340-be6161a56a0c
+- home-villa: https://images.unsplash.com/photo-1613490493576-7fde63acd811
+- home-town: https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3
+- home-flat: https://images.unsplash.com/photo-1600210492486-724fe5c67fb0
+- home-duplex: https://images.unsplash.com/photo-1600607687939-ce8a6c25118c
+- beauty-lipstick: https://images.unsplash.com/photo-1591360236480-4ed861025fa1
+- beauty-cream: https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19
+- beauty-set: https://images.unsplash.com/photo-1631730486572-226d1f595b68
+- beauty-serum: https://images.unsplash.com/photo-1573461160327-b450ce3d8e7f
+- beauty-oil: https://images.unsplash.com/photo-1617897903246-719242758050
+- coach: https://images.unsplash.com/photo-1573496359142-b8d87734a5a2
+- coach-session: https://images.unsplash.com/photo-1551836022-d5d88e9218df
+- coach-workshop: https://images.unsplash.com/photo-1552664730-d307ca884978
+- coach-programme: https://images.unsplash.com/photo-1522202176988-66273c2fd55f
+- tech-hero: https://images.unsplash.com/photo-1505740420928-5e560c06d30e
+- tech-over: https://images.unsplash.com/photo-1546435770-a3e426bf472b
+- tech-buds: https://images.unsplash.com/photo-1590658268037-6bf12165a8df
+- tech-watch: https://images.unsplash.com/photo-1523275335684-37898b6baf30
+- tech-brown: https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb
+- build-team: https://images.unsplash.com/photo-1541888946425-d81bb19240f5
+- build-office: https://images.unsplash.com/photo-1486406146926-c627a92ad1ab
+- build-store: https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d
+- build-site: https://images.unsplash.com/photo-1504307651254-35680f356dfd
+- build-plans: https://images.unsplash.com/photo-1503387762-592deb58ef4e
+- mood-bold: https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b
+- mood-calm: https://images.unsplash.com/photo-1524758631624-e2822e304c36
+- mood-rich: https://images.unsplash.com/photo-1517248135467-4c7edcad34c4
